@@ -13,8 +13,15 @@
 - New features
     - [ ] Invoices & payments
     - [ ] Notification methods
+        - [ ] Custom Methods (e.g. send Transaction to RabbitMQ)
         - [ ] Webhook
         - [ ] Telegram
+
+- New backends
+    - [ ] Bitcoin
+        - [ ] ZMQ + 3rd party indexers
+    - [ ] Ethereum
+        - [ ] ZMQ + Etherscan
 
 # Contact and Support
 
