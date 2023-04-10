@@ -16,12 +16,15 @@
         - [ ] Custom Methods (e.g. send Transaction to RabbitMQ)
         - [ ] Webhook
         - [ ] Telegram
+    - [ ] Calculate portfolio Profit & Loss
+    - [ ] Integrate with CEX
+    - [ ] Track addresses not owned by the user
 
 - New backends
     - [ ] Bitcoin
-        - [ ] ZMQ + 3rd party indexers
+        - [ ] ZMQ + RPC + 3rd party indexers
     - [ ] Ethereum
-        - [ ] ZMQ + Etherscan
+        - [ ] ZMQ + RPC + Etherscan
 
 # Contact and Support
 
