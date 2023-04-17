@@ -5,7 +5,12 @@
 
 ## Milestones
 
-- New protocols
+- Authentication methods
+    - [x] Confirmed email
+    - [ ] DeFi wallets
+    - [ ] 2FA
+
+- Protocols
     - [x] Bitcoin
     - [ ] Ethereum
     - [ ] Binance Smart Chain
